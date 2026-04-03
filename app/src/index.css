@@ -1,0 +1,22 @@
+html, body {
+  height: 100%;
+}
+
+:root {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size: 16px;
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  background: #050b08;
+}
+
+#root {
+  height: 100vh;
+}
+
+* { box-sizing: border-box; }
+
+p { margin: 0; }

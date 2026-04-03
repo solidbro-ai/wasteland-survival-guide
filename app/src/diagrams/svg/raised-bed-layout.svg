@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560">
+  <defs>
+    <style>
+      .bg{fill:#07110c;}
+      .line{fill:none;stroke:#46ffb1;stroke-width:6;stroke-linecap:round;stroke-linejoin:round;}
+      .thin{stroke-width:3;opacity:.9;}
+      .fill{fill:rgba(70,255,177,.07);stroke:#46ffb1;stroke-width:4;}
+      .label{fill:#b8ffd9;font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-size:22px;letter-spacing:.06em;}
+      .muted{opacity:.75;}
+      .labelLayer{ }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="900" height="560"/>
+
+  <text class="label" x="115" y="85">RAISED BED LAYOUT</text>
+
+  <!-- Beds -->
+  <rect class="fill" x="140" y="140" width="260" height="330" rx="18"/>
+  <rect class="fill" x="500" y="140" width="260" height="330" rx="18"/>
+
+  <!-- Path -->
+  <path class="line thin" d="M430 140 V470"/>
+  <path class="line thin" d="M470 140 V470"/>
+
+  <!-- Dimensions -->
+  <g class="labelLayer">
+    <text class="label muted" x="170" y="520">BED A</text>
+    <text class="label muted" x="530" y="520">BED B</text>
+    <text class="label muted" x="418" y="520">PATH</text>
+
+    <path class="line thin" d="M140 120 H400"/>
+    <path class="line thin" d="M140 120 v-18"/>
+    <path class="line thin" d="M400 120 v-18"/>
+    <text class="label muted" x="200" y="100">~8 ft</text>
+
+    <path class="line thin" d="M110 140 V470"/>
+    <path class="line thin" d="M110 140 h-18"/>
+    <path class="line thin" d="M110 470 h-18"/>
+    <text class="label muted" x="40" y="320" transform="rotate(-90 40 320)">~4 ft</text>
+
+    <text class="label" x="115" y="500">NOTES:</text>
+    <text class="label muted" x="115" y="532">Leave room for wheelbarrow + watering access.</text>
+  </g>
+</svg>

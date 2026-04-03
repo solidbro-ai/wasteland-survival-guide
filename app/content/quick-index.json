@@ -1,0 +1,57 @@
+[
+  {
+    "id": "water-contaminated",
+    "title": "Water may be contaminated",
+    "tags": ["water", "panic"],
+    "actions": [
+      { "type": "open", "label": "Panic: Water", "target": "panic-water" },
+      { "type": "open", "label": "Water: Find/Treat/Store", "target": "water-purification" },
+      { "type": "route", "label": "Log treatment batch", "target": "/water" }
+    ]
+  },
+  {
+    "id": "cold-person",
+    "title": "Someone is dangerously cold",
+    "tags": ["cold", "medical", "panic"],
+    "actions": [
+      { "type": "open", "label": "Panic: Hypothermia", "target": "panic-hypothermia" },
+      { "type": "open", "label": "Panic: Shelter", "target": "panic-shelter" }
+    ]
+  },
+  {
+    "id": "bleeding",
+    "title": "Heavy bleeding",
+    "tags": ["medical", "panic"],
+    "actions": [
+      { "type": "open", "label": "Panic: Bleeding", "target": "panic-bleeding" }
+    ]
+  },
+  {
+    "id": "running-low",
+    "title": "Running low on essentials",
+    "tags": ["inventory", "planning"],
+    "actions": [
+      { "type": "route", "label": "Alerts dashboard", "target": "/alerts" },
+      { "type": "route", "label": "Minimums (Par Levels)", "target": "/par" },
+      { "type": "route", "label": "Inventory", "target": "/inventory" }
+    ]
+  },
+  {
+    "id": "no-power",
+    "title": "Power is out / battery rationing",
+    "tags": ["power"],
+    "actions": [
+      { "type": "route", "label": "Power Planner", "target": "/power" },
+      { "type": "route", "label": "Radio Log", "target": "/radio" }
+    ]
+  },
+  {
+    "id": "food-rotation",
+    "title": "Need to rotate pantry",
+    "tags": ["food", "planning"],
+    "actions": [
+      { "type": "route", "label": "Pantry Rotation", "target": "/pantry" },
+      { "type": "route", "label": "Inventory (expirations)", "target": "/inventory" }
+    ]
+  }
+]

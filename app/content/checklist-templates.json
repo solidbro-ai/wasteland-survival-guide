@@ -1,0 +1,65 @@
+[
+  {
+    "id": "pack-list-basic",
+    "name": "Pack List (Basic)",
+    "items": [
+      "Water container",
+      "Water treatment (filter/chem/boil plan)",
+      "Calories (high-density food)",
+      "Rain layer / poncho",
+      "Warm layer",
+      "Headlamp + spare batteries",
+      "Lighter + backup ignition",
+      "First aid basics",
+      "Knife or multi-tool",
+      "Cordage",
+      "Map + compass",
+      "Notebook + pencil"
+    ]
+  },
+  {
+    "id": "bug-out-72h",
+    "name": "Bug-Out (72 Hour)",
+    "items": [
+      "3 days water plan (carry + refill strategy)",
+      "3 days food",
+      "Shelter (tarp/bivy/tent)",
+      "Sleep system",
+      "Hygiene kit",
+      "Spare socks",
+      "Cash + IDs (if relevant)",
+      "Radio (if available)",
+      "Power bank",
+      "Basic tools + repair kit"
+    ]
+  },
+  {
+    "id": "winter-prep",
+    "name": "Winter Prep",
+    "items": [
+      "Heat source + safe ventilation plan",
+      "Insulation draft sealing",
+      "Fuel inventory",
+      "Emergency lighting",
+      "Water storage protected from freezing",
+      "Calorie-dense pantry",
+      "Warm bedding",
+      "Snow/ice traction",
+      "Medical supplies",
+      "Backup cooking method"
+    ]
+  },
+  {
+    "id": "canning-day",
+    "name": "Canning Day",
+    "items": [
+      "Clean jars + lids",
+      "Jar lifter + funnel",
+      "Vinegar + towels",
+      "Recipe + timing reference",
+      "Labeling (date + contents)",
+      "Cooling rack / space",
+      "Storage area ready"
+    ]
+  }
+]

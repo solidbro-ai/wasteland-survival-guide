@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560">
+  <defs>
+    <style>
+      .bg{fill:#07110c;}
+      .line{fill:none;stroke:#46ffb1;stroke-width:6;stroke-linecap:round;stroke-linejoin:round;}
+      .thin{stroke-width:3;opacity:.9;}
+      .label{fill:#b8ffd9;font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-size:22px;letter-spacing:.06em;}
+      .muted{opacity:.75;}
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="900" height="560"/>
+
+  <!-- Top view circles -->
+  <circle class="line" cx="260" cy="240" r="120"/>
+  <circle class="line thin" cx="540" cy="260" r="80"/>
+
+  <!-- Tunnel -->
+  <path class="line" d="M360 240 C420 240 440 250 470 260"/>
+  <path class="line thin" d="M360 255 C420 255 440 265 470 275"/>
+
+  <!-- Air flow arrows -->
+  <path class="line thin" d="M455 310 l35 -25"/>
+  <path class="line thin" d="M490 285 l-8 38"/>
+  <path class="line thin" d="M410 225 l35 0"/>
+  <path class="line thin" d="M445 225 l-15 -10"/>
+  <path class="line thin" d="M445 225 l-15 10"/>
+
+  <!-- Labels -->
+  <text class="label" x="150" y="85">DAKOTA FIRE PIT</text>
+
+  <text class="label muted label" x="140" y="420">FIRE CHAMBER</text>
+  <text class="label muted" x="470" y="420">AIR INTAKE</text>
+  <text class="label muted" x="380" y="360">TUNNEL</text>
+
+  <text class="label" x="115" y="500">NOTES:</text>
+  <text class="label muted" x="115" y="532">Lower light/smoke visibility. Keep safe ventilation.</text>
+
+  <!-- Leader lines -->
+  <path class="line thin" d="M230 390 L260 360"/>
+  <path class="line thin" d="M520 390 L540 340"/>
+  <path class="line thin" d="M410 342 L420 292"/>
+</svg>
